@@ -1,0 +1,35 @@
+<div class="create">
+    <h2>Ajouter un ingrédient brut</h2>
+
+    <form (ngSubmit)="addIngredient()">
+        <input type="text" [(ngModel)]="name" name="name" placeholder="Nom de l'ingrédient" required>
+
+        <select [(ngModel)]="type" name="type" required>
+            <option value="" disabled>Choisir une catégorie</option>
+            <option value="Légumes">Légumes</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Viandes">Viandes</option>
+            <option value="Poissons">Poissons</option>
+            <option value="Féculents">Féculents</option>
+            <option value="Produit laitier">Produit laitier</option>
+            <option value="Autre">Autre</option>
+        </select>
+
+        <select [(ngModel)]="unit" name="unit" required>
+            <option value="">-- Unité --</option>
+            <option value="g">g</option>
+            <option value="ml">ml</option>
+            <option value="pièce">pièce</option>
+        </select>
+
+        <button type="submit">Ajouter</button>
+    </form>
+</div>
+
+<h2>Ingrédients ajoutés</h2>
+<ul>
+    <li *ngFor="let ing of ingredients" class="ingredient">
+        {{ ing.name }} - {{ ing.type }} - {{ ing.unit }}
+        <button (click)="removeIngredient(ing.name)" class="delete">Supprimer</button>
+    </li>
+</ul>

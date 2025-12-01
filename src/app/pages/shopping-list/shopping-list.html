@@ -1,0 +1,12 @@
+<h2>Ma liste de courses</h2>
+<ul>
+    <div *ngFor="let group of shopping.getShoppingListByType()">
+        <h3>{{ group.type }}</h3>
+        <ul>
+            <li *ngFor="let ing of group.items" class="ingredient">
+                {{ ing.name }} ({{ ing.quantity }} {{ ing.unit }})
+                <button (click)="remove(ing)" class="delete">Supprimer</button>
+            </li>
+        </ul>
+    </div>
+</ul>
