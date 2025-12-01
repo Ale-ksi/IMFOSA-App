@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Imfosa
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# IMFOSA-App
+Application Angular/TypeScript permettant de gérer une liste de courses en fonction de plats à cuisiner, avec gestion des ingrédients et sauvegarde locale.
+>>>>>>> 3d8b8763182436a18e8a628e4bc773f3f081be30
